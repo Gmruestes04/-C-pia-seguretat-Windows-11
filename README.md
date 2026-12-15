@@ -80,6 +80,6 @@ La còpia original i les dues còpies generen tres còpies de les dades. S'utili
 
    ![Retenció intel·ligent i opcions avançades](<img/Captura de pantalla 2026-12-15 162119.png>)
 
-7. Executeu la primera còpia manualment amb **Comença**. Això permet comprovar ara la connexió i les credencials, sense esperar fins a les 18:00.
+
 
 
